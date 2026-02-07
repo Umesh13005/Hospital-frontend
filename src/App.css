@@ -1,0 +1,46 @@
+/* App.css (optional)
+   globals.css is the main design system.
+   Keep App.css for tiny per-app tweaks or overrides.
+*/
+
+#root {
+  min-height: 100vh;
+}
+
+/* Ensure form controls inherit our font everywhere */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Make tables look nicer (used in admin lists) */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  font-size: 12px;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: rgba(11, 16, 32, 0.62);
+}
+
+td,
+th {
+  padding: 10px;
+  vertical-align: top;
+}
+
+tbody tr:hover {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+/* Nice focus outline for keyboard users */
+:focus-visible {
+  outline: none;
+  box-shadow: var(--ring);
+  border-radius: 12px;
+}
